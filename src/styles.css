@@ -242,21 +242,19 @@ main::before {
 }
 
 .nav-logo-mark {
-  width: 25px;
-  height: 25px;
+  width: 28px;
+  height: 28px;
 
-  display: grid;
-  place-items: center;
+  display: block;
+  object-fit: cover;
 
   border:
     1px solid var(--border-accent);
 
   border-radius: 7px;
 
-  color: var(--accent);
-
   background:
-    var(--accent-soft);
+    #0d1411;
 
   transition:
     transform 0.4s var(--ease),

@@ -347,9 +347,11 @@ function App() {
           onClick={() => scrollToSection("top")}
           aria-label="Go to top"
         >
-          <span className="nav-logo-mark">
-            V
-          </span>
+          <img
+            src="/verefield-logo.jpg"
+            alt="VereField logo"
+            className="nav-logo-mark"
+          />
 
           <span>VEREFIELD</span>
         </button>
