@@ -1,10 +1,6 @@
-# NiteField Landing Page
+# VereField Landing Page
 
-Standalone landing page project, separate from the NiteField corporate website.
-
-## Founders
-- Nithyananthan — Founder
-- Akash — Co-Founder
+Standalone landing page project, separate from the VereField corporate website.
 
 ## Run
 npm install

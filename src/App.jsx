@@ -348,10 +348,10 @@ function App() {
           aria-label="Go to top"
         >
           <span className="nav-logo-mark">
-            N
+            V
           </span>
 
-          <span>NITEFIELD</span>
+          <span>VEREFIELD</span>
         </button>
 
         <nav className="nav-links">
@@ -500,7 +500,7 @@ function App() {
           </h1>
 
           <p className="hero-description">
-            NiteField collects, verifies and structures
+            VereField collects, verifies and structures
             real-world business data so organizations
             can make decisions with greater confidence.
           </p>
@@ -561,7 +561,7 @@ function App() {
       <div
         className="ticker"
         data-reveal="fade"
-        aria-label="NiteField capabilities"
+        aria-label="VereField capabilities"
       >
         <div className="ticker-mask">
           <div className="ticker-track">
@@ -731,7 +731,7 @@ function App() {
           <div>
 
             <div className="section-kicker">
-              THE NITEFIELD METHOD
+              THE VEREFIELD METHOD
             </div>
 
             <h2>
@@ -953,7 +953,7 @@ function App() {
           <div className="about-copy">
 
             <div className="section-kicker">
-              ABOUT NITEFIELD
+              ABOUT VEREFIELD
             </div>
 
             <h2>
@@ -961,22 +961,25 @@ function App() {
               <br />
 
               <span>
-                business built around evidence.
+                company built around evidence.
               </span>
             </h2>
 
             <p>
-              NiteField is an independent field
-              intelligence and market research business
-              within the broader NSK Groups ecosystem.
+              VereField is an independent field
+              intelligence and market research company
+              dedicated to turning real-world physical
+              presence into reliable, structured data.
             </p>
 
             <p>
-              We focus on collecting, verifying and
-              structuring real-world business information
-              so organizations can understand local
-              markets, validate assumptions and make
-              better-informed decisions.
+              <strong>How we work:</strong> Our teams
+              capture primary business data on the
+              ground, cross-verify every record through
+              geo-validation and multi-stage quality
+              assurance, and deliver clean,
+              decision-ready intelligence tailored to
+              each project.
             </p>
 
           </div>
@@ -984,7 +987,7 @@ function App() {
           <div>
 
             <div className="founders-label">
-              FOUNDING TEAM
+              VISION &amp; MISSION
             </div>
 
             <div className="founders-grid">
@@ -992,19 +995,22 @@ function App() {
               <article className="founder-card">
 
                 <div className="founder-initial">
-                  N
+                  01
                 </div>
 
                 <h3>
-                  Nithyananthan
+                  Our Vision
                 </h3>
 
                 <div className="founder-role">
-                  Founder
+                  LONG-TERM DIRECTION
                 </div>
 
                 <p>
-                  Field intelligence & business direction
+                  To become the most trusted ground-truth
+                  intelligence layer for organizations
+                  making real-world market, expansion and
+                  operational decisions.
                 </p>
 
               </article>
@@ -1012,19 +1018,22 @@ function App() {
               <article className="founder-card">
 
                 <div className="founder-initial">
-                  A
+                  02
                 </div>
 
                 <h3>
-                  Akash
+                  Our Mission
                 </h3>
 
                 <div className="founder-role">
-                  Co-Founder
+                  CORE COMMITMENT
                 </div>
 
                 <p>
-                  Operations & growth
+                  To collect, verify and structure
+                  accurate real-world business data
+                  through disciplined field operations
+                  and transparent quality standards.
                 </p>
 
               </article>
@@ -1070,7 +1079,7 @@ function App() {
           </div>
 
           <p>
-            NiteField can support projects where
+            VereField can support projects where
             physical presence, local conditions and
             verified business information influence
             decisions.
@@ -1336,7 +1345,7 @@ function App() {
       <footer className="footer">
 
         <div>
-          © {new Date().getFullYear()} NITEFIELD
+          © {new Date().getFullYear()} VEREFIELD
         </div>
 
         <div>
